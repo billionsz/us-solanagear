@@ -1,0 +1,29 @@
+{
+  "file": "/workspace/billionsz-batch-3/sites/us-solanagear/index.html",
+  "title": "Solana Gear® | USA Website",
+  "wordCount": 1584,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 1,
+  "bannedHits": [
+    "tailored"
+  ],
+  "missingFullStopCount": 0,
+  "missingFullStop": [],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 5.83,
+  "maxOverlapSibling": "solana-gear",
+  "identicalSents": 6,
+  "identicalSamples": [
+    "solana-gear: what happens after i click the solana gear buy now button",
+    "solana-gear: solana gear is a trademark of its owner",
+    "solana-gear: advertising disclosure we may earn a commission when you buy through links on th"
+  ]
+}
