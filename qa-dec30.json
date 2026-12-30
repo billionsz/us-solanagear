@@ -8,10 +8,8 @@
     "en": 0,
     "spacedHyphen": 0
   },
-  "bannedCount": 1,
-  "bannedHits": [
-    "tailored"
-  ],
+  "bannedCount": 0,
+  "bannedHits": [],
   "missingFullStopCount": 0,
   "missingFullStop": [],
   "prefixDupsCount": 0,
